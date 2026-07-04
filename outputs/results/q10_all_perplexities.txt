@@ -1,0 +1,26 @@
+Complete Perplexity Comparison
+==================================================
+
+Model               Perplexity
+--------------------------------------------------
+Unigram             1275.7641
+Bigram (Laplace)    1900.6926
+Trigram (Laplace)   6226.8846
+
+Discussion:
+--------------------------------------------------
+The trigram model has HIGHER perplexity than the bigram model.
+
+Reasons:
+1. SPARSITY: Trigrams are much sparser than bigrams.
+   Many trigram contexts appear rarely or never in training.
+
+2. SMOOTHING: Add-1 smoothing redistributes too much probability
+   mass to unseen events in sparse trigram space.
+
+3. LONGER HISTORY: While conditioning on longer history should
+   theoretically help, the extreme sparsity hurts more than
+   the additional context helps.
+
+4. TRAINING DATA SIZE: Our corpus (~150K tokens) is too small
+   to reliably estimate trigram probabilities.

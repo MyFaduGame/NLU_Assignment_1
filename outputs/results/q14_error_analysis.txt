@@ -1,0 +1,21 @@
+Q14: Error Analysis - 10 Mistagged Examples
+======================================================================
+
+Token           Gold Tag     Predicted    Error Type
+----------------------------------------------------------------------
+as-it-were      ADV          VERB         Out-of-vocabulary word
+demoniac        ADJ          NOUN         Out-of-vocabulary word
+registrar       NOUN         .            Out-of-vocabulary word
+blows           VERB         NOUN         Lexical ambiguity (noun/verb)
+interests       VERB         NOUN         Lexical ambiguity (noun/verb)
+wandered        VERB         NOUN         Lexical ambiguity (noun/verb)
+Beech           NOUN         ADJ          Adjective-noun confusion
+whole           NOUN         ADJ          Adjective-noun confusion
+Red             NOUN         ADJ          Adjective-noun confusion
+because         ADP          ADV          Sparse context or ambiguity
+
+----------------------------------------------------------------------
+Summary:
+Most frequent error type: other
+
+Reason: POS tagging inherently faces lexical ambiguity.

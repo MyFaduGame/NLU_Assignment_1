@@ -1,0 +1,9 @@
+Model Perplexity Comparison
+========================================
+Unigram Model: 1275.7641
+Bigram Model (Laplace): 1900.6926
+
+Explanation:
+Bigram model has lower perplexity because it conditions on the
+previous word, capturing local word dependencies and context.
+Unigram model treats each word independently, missing sequential patterns.

@@ -1,0 +1,18 @@
+Q11: Transition and Emission Probabilities
+======================================================================
+
+5 Most Probable Transitions from NOUN:
+--------------------------------------------------
+NOUN -> .          : 0.277485
+NOUN -> ADP        : 0.251882
+NOUN -> VERB       : 0.156055
+NOUN -> NOUN       : 0.155664
+NOUN -> CONJ       : 0.059691
+
+5 Most Probable Emissions from VERB:
+--------------------------------------------------
+VERB -> is              : 0.049288
+VERB -> was             : 0.037383
+VERB -> be              : 0.029177
+VERB -> are             : 0.021349
+VERB -> had             : 0.017899

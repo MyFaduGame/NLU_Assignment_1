@@ -1,0 +1,46 @@
+Top-20 Most Frequent Words:
+========================================
+1	the		10838
+2	and		5423
+3	of		3736
+4	to		3659
+5	in		2762
+6	is		2660
+7	a		2214
+8	that		1649
+9	this		1588
+10	we		1508
+11	on		1504
+12	i		1416
+13	for		1373
+14	you		1333
+15	it		1141
+16	are		1092
+17	will		996
+18	as		955
+19	he		941
+20	with		880
+
+
+Bottom-20 Least Frequent Words:
+========================================
+1	metres		1
+2	pinnate		1
+3	leaflets		1
+4	onesiphorus		1
+5	killeth		1
+6	nstallation		1
+7	scorpions		1
+8	spontaneously		1
+9	stricken		1
+10	boards		1
+11	escaped		1
+12	bhutkrat		1
+13	existences		1
+14	overheating		1
+15	apostleship		1
+16	wept		1
+17	bitterly		1
+18	remover		1
+19	illness		1
+20	explanatory		1

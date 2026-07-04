@@ -1,0 +1,13 @@
+Q13: Tagger Evaluation Results
+======================================================================
+
+Overall Token Accuracy:      0.9303 (93.03%)
+Seen Word Accuracy:          0.9475 (94.75%)
+Unseen (OOV) Word Accuracy:  0.4646 (46.46%)
+
+Comment:
+----------------------------------------------------------------------
+Seen words have higher accuracy because the model has learned their
+typical POS tags from training data. Unseen (OOV) words have lower
+accuracy because the model must rely only on transition probabilities
+and smoothing, without specific emission information for those words.

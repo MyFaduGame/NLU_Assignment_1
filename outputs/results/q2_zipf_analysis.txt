@@ -1,0 +1,6 @@
+Zipf's Law Analysis
+========================================
+Slope: -1.2476
+Intercept: 11.3291
+Expected slope (Zipf's Law): -1.0
+Deviation: 0.2476

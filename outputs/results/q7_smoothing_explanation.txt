@@ -1,0 +1,13 @@
+Q7: Why is raw MLE insufficient and what does Laplace smoothing solve?
+======================================================================
+
+Raw MLE Problem:
+- MLE assigns zero probability to unseen bigrams
+- Any unseen bigram in test set causes probability = 0
+- This makes perplexity infinite or undefined
+
+Laplace Smoothing Solution:
+- Adds 1 to all bigram counts (even zero counts)
+- Ensures no bigram has zero probability
+- Formula: P(w_i | w_{i-1}) = (count(w_{i-1}, w_i) + 1) / (count(w_{i-1}) + V)
+- where V is vocabulary size
